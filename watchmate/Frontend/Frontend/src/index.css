@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-dark-600;
+  }
+  
+  body {
+    @apply bg-white text-light-100 font-sans antialiased;
+    font-family: "Inter", sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Cormorant Garamond", serif;
+    @apply font-semibold tracking-wide;
+  }
+}
+
+@layer components {
+  .primary-btn {
+    @apply bg-gold font-medium px-8 py-3 rounded-md 
+           hover:bg-gold-dark
+           transition-all duration-300 text-white uppercase tracking-widest text-sm;
+  }
+  
+  .glass {
+    @apply bg-white border border-dark-600 shadow-sm;
+  }
+  
+  .card-modern {
+    @apply bg-white rounded-lg p-6 border border-dark-600 transition-all duration-300 
+           hover:shadow-md hover:border-gold/40;
+  }
+  
+  .input-modern {
+    @apply bg-white border border-dark-600 rounded-md px-4 py-3 
+           text-light-100 placeholder:text-light-300 
+           focus:outline-none focus:border-gold
+           transition-all duration-200;
+  }
+  
+  .text-gradient {
+    @apply text-gold;
+  }
+}
+
+.custom-gap {
+  column-gap: -100px;
+  row-gap: 2.5rem;
+}
